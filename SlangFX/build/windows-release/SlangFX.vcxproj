@@ -1,0 +1,463 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{F505F613-7742-357A-BD34-EAD61B3C0E2C}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>SlangFX</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">SlangFX.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">SlangFX</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.prm</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">SlangFX.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">SlangFX</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.prm</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">SlangFX.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">SlangFX</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.prm</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">SlangFX.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">SlangFX</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.prm</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU\KernelSupport;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Projects\GPUVideoFilter\Utils;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Headers;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Util;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\include;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;WIN32_LEAN_AND_MEAN;NOMINMAX;SLANGFX_WINDOWS=1;CMAKE_INTDIR="Debug";SlangFX_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;WIN32_LEAN_AND_MEAN;NOMINMAX;SLANGFX_WINDOWS=1;CMAKE_INTDIR=\"Debug\";SlangFX_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU\KernelSupport;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Projects\GPUVideoFilter\Utils;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Headers;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Util;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\include;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU\KernelSupport;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Projects\GPUVideoFilter\Utils;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Headers;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Util;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\include;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>Copying slang.dll to output directory</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/external/slang/bin/slang.dll" "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/Debug/slang.dll"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\lib\slang.lib;d3d12.lib;dxgi.lib;d3dcompiler.lib;dxguid.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/Debug/SlangFX.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/Debug/SlangFX.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU\KernelSupport;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Projects\GPUVideoFilter\Utils;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Headers;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Util;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\include;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;NOMINMAX;SLANGFX_WINDOWS=1;CMAKE_INTDIR="Release";SlangFX_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;NOMINMAX;SLANGFX_WINDOWS=1;CMAKE_INTDIR=\"Release\";SlangFX_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU\KernelSupport;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Projects\GPUVideoFilter\Utils;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Headers;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Util;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\include;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU\KernelSupport;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Projects\GPUVideoFilter\Utils;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Headers;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Util;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\include;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>Copying slang.dll to output directory</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/external/slang/bin/slang.dll" "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/Release/slang.dll"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\lib\slang.lib;d3d12.lib;dxgi.lib;d3dcompiler.lib;dxguid.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/Release/SlangFX.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <ProgramDataBaseFile>C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/Release/SlangFX.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU\KernelSupport;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Projects\GPUVideoFilter\Utils;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Headers;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Util;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\include;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;NOMINMAX;SLANGFX_WINDOWS=1;CMAKE_INTDIR="MinSizeRel";SlangFX_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;NOMINMAX;SLANGFX_WINDOWS=1;CMAKE_INTDIR=\"MinSizeRel\";SlangFX_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU\KernelSupport;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Projects\GPUVideoFilter\Utils;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Headers;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Util;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\include;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU\KernelSupport;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Projects\GPUVideoFilter\Utils;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Headers;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Util;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\include;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>Copying slang.dll to output directory</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/external/slang/bin/slang.dll" "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/MinSizeRel/slang.dll"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\lib\slang.lib;d3d12.lib;dxgi.lib;d3dcompiler.lib;dxguid.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/MinSizeRel/SlangFX.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/MinSizeRel/SlangFX.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU\KernelSupport;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Projects\GPUVideoFilter\Utils;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Headers;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Util;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\include;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;NOMINMAX;SLANGFX_WINDOWS=1;CMAKE_INTDIR="RelWithDebInfo";SlangFX_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;NOMINMAX;SLANGFX_WINDOWS=1;CMAKE_INTDIR=\"RelWithDebInfo\";SlangFX_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU\KernelSupport;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Projects\GPUVideoFilter\Utils;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Headers;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Util;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\include;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Headers\PrGPU\KernelSupport;C:\Users\Tucker\Downloads\Premiere Pro 22.0 C++ SDK\Premiere Pro 22.0 C++ SDK\Examples\Projects\GPUVideoFilter\Utils;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Headers;C:\Users\Tucker\Downloads\October2021_AfterEffectsSDK_Windows\AfterEffectsSDK\Examples\Util;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\include;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>Copying slang.dll to output directory</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/external/slang/bin/slang.dll" "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/RelWithDebInfo/slang.dll"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\external\slang\lib\slang.lib;d3d12.lib;dxgi.lib;d3dcompiler.lib;dxguid.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/RelWithDebInfo/SlangFX.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/RelWithDebInfo/SlangFX.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX" "-BC:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release" --check-stamp-file "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\4.3.2\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX" "-BC:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release" --check-stamp-file "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\4.3.2\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX" "-BC:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release" --check-stamp-file "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\4.3.2\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX" "-BC:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release" --check-stamp-file "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\4.3.2\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\src\SlangFX_Main.cpp" />
+    <ClCompile Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\src\ShaderLoader.cpp" />
+    <ClCompile Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\src\SlangCompiler.cpp" />
+    <ClCompile Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\src\PipelineManager.cpp" />
+    <ClCompile Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12\DX12Backend.cpp" />
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\SlangFX_Plugin.h" />
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\ShaderTypes.h" />
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\ShaderLoader.h" />
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\SlangCompiler.h" />
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\GPUBackend.h" />
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\PipelineManager.h" />
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\stb_image.h" />
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12\DX12Backend.h" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\build\windows-release\ZERO_CHECK.vcxproj">
+      <Project>{9F93204E-036A-355C-892E-0CCC03166825}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

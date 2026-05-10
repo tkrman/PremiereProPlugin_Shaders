@@ -1,0 +1,10 @@
+^C:\USERS\TUCKER\DOCUMENTS\PREMIERE PLUGINS\TEST-7F0MQI\PREMIEREPROPLUGIN_SHADERS\SLANGFX\BUILD\WINDOWS-RELEASE\CMAKEFILES\8EB830ABD002C62935030AF760730342\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX" "-BC:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Tucker/Documents/Premiere Plugins/Test-7f0mqi/PremiereProPlugin_Shaders/SlangFX/build/windows-release/SlangFX.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,81 @@
+{
+    "version": 3,
+    "configurePresets": [
+        {
+            "name": "windows-debug",
+            "displayName": "Windows Debug (DX12)",
+            "description": "Debug build targeting DirectX 12",
+            "generator": "Visual Studio 17 2022",
+            "architecture": "x64",
+            "binaryDir": "${sourceDir}/build/windows-debug",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "PREMIERE_SDK_ROOT": "C:/Users/Tucker/Downloads/Premiere Pro 22.0 C++ SDK/Premiere Pro 22.0 C++ SDK/Examples",
+                "SLANG_SDK_ROOT": "${sourceDir}/external/slang"
+            }
+        },
+        {
+            "name": "windows-release",
+            "displayName": "Windows Release (DX12)",
+            "description": "Optimized release build targeting DirectX 12",
+            "generator": "Visual Studio 17 2022",
+            "architecture": "x64",
+            "binaryDir": "${sourceDir}/build/windows-release",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "PREMIERE_SDK_ROOT": "C:/Users/Tucker/Downloads/Premiere Pro 22.0 C++ SDK/Premiere Pro 22.0 C++ SDK/Examples",
+                "SLANG_SDK_ROOT": "${sourceDir}/external/slang"
+            }
+        },
+        {
+            "name": "macos-debug",
+            "displayName": "macOS Debug (Metal)",
+            "description": "Debug build targeting Apple Metal",
+            "generator": "Xcode",
+            "binaryDir": "${sourceDir}/build/macos-debug",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_OSX_ARCHITECTURES": "arm64;x86_64",
+                "CMAKE_OSX_DEPLOYMENT_TARGET": "12.0",
+                "PREMIERE_SDK_ROOT": "/opt/AdobeSDK/Premiere",
+                "SLANG_SDK_ROOT": "/opt/slang"
+            }
+        },
+        {
+            "name": "macos-release",
+            "displayName": "macOS Release (Metal)",
+            "description": "Optimized release build targeting Apple Metal",
+            "generator": "Xcode",
+            "binaryDir": "${sourceDir}/build/macos-release",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_OSX_ARCHITECTURES": "arm64;x86_64",
+                "CMAKE_OSX_DEPLOYMENT_TARGET": "12.0",
+                "PREMIERE_SDK_ROOT": "/opt/AdobeSDK/Premiere",
+                "SLANG_SDK_ROOT": "/opt/slang"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "windows-debug",
+            "configurePreset": "windows-debug",
+            "configuration": "Debug"
+        },
+        {
+            "name": "windows-release",
+            "configurePreset": "windows-release",
+            "configuration": "Release"
+        },
+        {
+            "name": "macos-debug",
+            "configurePreset": "macos-debug",
+            "configuration": "Debug"
+        },
+        {
+            "name": "macos-release",
+            "configurePreset": "macos-release",
+            "configuration": "Release"
+        }
+    ]
+}

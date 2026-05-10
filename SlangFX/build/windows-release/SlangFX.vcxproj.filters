@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\src\SlangFX_Main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\src\ShaderLoader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\src\SlangCompiler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\src\PipelineManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12\DX12Backend.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\SlangFX_Plugin.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\ShaderTypes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\ShaderLoader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\SlangCompiler.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\GPUBackend.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\PipelineManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\include\stb_image.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\gpu\dx12\DX12Backend.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Tucker\Documents\Premiere Plugins\Test-7f0mqi\PremiereProPlugin_Shaders\SlangFX\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{D9017FCB-EE77-39AE-98AF-603BF9C883EE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{C8B56B7F-C34C-3445-81E4-FB8F7FC18596}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

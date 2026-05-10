@@ -1,0 +1,12 @@
+# Slang SDK binaries (downloaded externally, too large for GitHub)
+SlangFX/external/
+
+# Build outputs
+SlangFX/build/
+*.dll
+*.lib
+*.exe
+*.pdb
+*.obj
+*.ilk
+*.exp
